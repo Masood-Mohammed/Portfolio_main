@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mohammed Masoodulla Shariff | AI Engineer</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700&family=Space+Grotesk:wght@400;600;700&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- AOS Animation CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="profile.png">
+</head>
+
+<body>
+    <!-- Theme Toggle -->
+    <button id="theme-toggle" aria-label="Toggle Theme" title="Switch between Dark and Light Mode">
+        <i class="fas fa-sun"></i>
+    </button>
+
+    <!-- Canvas for Particles -->
+    <canvas id="particles-canvas"></canvas>
+
+    <!-- Navigation -->
+    <nav class="glass-nav">
+        <div class="logo">MS<span>.</span></div>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#certifications">Certifications</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="hamburger">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="hero" class="hero-section">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="glitch" data-text="Mohammed Masoodulla Shariff">
+                    Mohammed Masoodulla Shariff
+                </h1>
+                <div class="typing-container">
+                    <span class="typing-text"></span><span class="cursor">|</span>
+                </div>
+                <div class="hero-cta">
+                    <a href="#projects" class="btn btn-primary">
+                        <span>View Projects</span> <i class="fas fa-chevron-right"></i>
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">
+                        <span>Contact Me</span>
+                    </a>
+                </div>
+                <div class="social-links-hero">
+                    <a href="https://www.linkedin.com/in/mohammed-masood-6a79a42a5?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+                        target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://github.com/Masood-Mohammed" target="_blank"><i class="fab fa-github"></i></a>
+                </div>
+            </div>
+
+            <div class="hero-image-wrapper">
+                <div class="profile-glow"></div>
+                <img src="profile.png" alt="Mohammed Masoodulla Shariff" class="profile-img"
+                    onerror="this.src='https://via.placeholder.com/300x300/1C1C24/FFD700?text=Profile+Image'">
+            </div>
+        </div>
+
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">About <span>Me</span></h2>
+            <div class="about-grid">
+                <div class="about-text glass-card" data-aos="fade-right">
+                    <p>I am an IT student at <strong>JNTU-GV College of Engineering</strong>, profoundly passionate
+                        about AI, Machine Learning, and building intelligent systems.</p>
+                    <p>My journey spans from developing full-stack applications as a Software Development Intern to
+                        leading tech communities as the Event Head at ACM Students Chapter.</p>
+                    <div class="highlight-boxes">
+                        <div class="h-box">
+                            <i class="fas fa-brain"></i>
+                            <span>AI / ML Focus</span>
+                        </div>
+                        <div class="h-box">
+                            <i class="fas fa-code"></i>
+                            <span>Full Stack</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- 3D Abstract Graphic / Info -->
+                <div class="about-visual" data-aos="fade-left">
+                    <div class="tech-sphere">
+                        <div class="ring"></div>
+                        <div class="ring"></div>
+                        <div class="ring"></div>
+                        <i class="fas fa-robot text-neon"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Featured <span>Projects</span></h2>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card default-tilt" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="project-content">
+                        <div class="project-icon"><i class="fas fa-vial"></i></div>
+                        <h3>Kidney Stone Prediction</h3>
+                        <p class="project-type">Machine Learning</p>
+                        <p class="description">Built using Python, Scikit-learn, and Pandas. Compared Logistic
+                            Regression, Random Forest, SVC, and GaussianNB to evaluate optimal model accuracy.</p>
+                        <div class="tech-stack">
+                            <span>Python</span><span>Scikit-learn</span><span>Pandas</span>
+                        </div>
+                        <a href="#" class="project-link"><i class="fab fa-github"></i> View Source</a>
+                    </div>
+                    <div class="glow-effect"></div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card default-tilt" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="project-content">
+                        <div class="project-icon"><i class="fas fa-heartbeat"></i></div>
+                        <h3>Heart Disease Prediction</h3>
+                        <p class="project-type">Data Science & ML</p>
+                        <p class="description">Implemented rigorous data preprocessing and evaluated ML models (Logistic
+                            Regression vs SVM) to predict heart disease vulnerability.</p>
+                        <div class="tech-stack">
+                            <span>Python</span><span>SVM</span><span>Logistic Regression</span>
+                        </div>
+                        <a href="#" class="project-link"><i class="fab fa-github"></i> View Source</a>
+                    </div>
+                    <div class="glow-effect"></div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card default-tilt" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="project-content">
+                        <div class="project-icon"><i class="fas fa-film"></i></div>
+                        <h3>Movie Recommendation System</h3>
+                        <p class="project-type">NLP / Content-Based Filter</p>
+                        <p class="description">Developed a content-based filtering system using TF-IDF, CountVectorizer,
+                            and Cosine Similarity to rank and recommend relevant movies.</p>
+                        <div class="tech-stack">
+                            <span>Python</span><span>NLP</span><span>Cosine Similarity</span>
+                        </div>
+                        <a href="#" class="project-link"><i class="fab fa-github"></i> View Source</a>
+                    </div>
+                    <div class="glow-effect"></div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card default-tilt" data-aos="zoom-in" data-aos-delay="400">
+                    <div class="project-content">
+                        <div class="project-icon"><i class="fas fa-users-cog"></i></div>
+                        <h3>Employee Management System</h3>
+                        <p class="project-type">Full-Stack Web App</p>
+                        <p class="description">Engineered a complete management system featuring JWT-based
+                            authentication and full CRUD operations. Backed by JSP, Servlets, and MySQL.</p>
+                        <div class="tech-stack">
+                            <span>JSP</span><span>Servlets</span><span>MySQL</span>
+                        </div>
+                        <a href="#" class="project-link"><i class="fab fa-github"></i> View Source</a>
+                    </div>
+                    <div class="glow-effect"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Core <span>Skills</span></h2>
+            <div class="skills-wrapper">
+                <div class="skills-category glass-card" data-aos="fade-right">
+                    <h3>Programming</h3>
+                    <div class="skills-grid">
+                        <div class="skill-badge" data-aos="zoom-in" data-aos-delay="100">
+                            <i class="fab fa-python python-icon"></i>
+                            <span>Python</span>
+                        </div>
+                        <div class="skill-badge" data-aos="zoom-in" data-aos-delay="200">
+                            <i class="fab fa-java java-icon"></i>
+                            <span>Java</span>
+                        </div>
+                        <div class="skill-badge" data-aos="zoom-in" data-aos-delay="300">
+                            <i class="fas fa-copyright c-icon"></i>
+                            <span>C Language</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skills-category glass-card" data-aos="fade-left">
+                    <h3>Web Technologies</h3>
+                    <div class="skills-grid">
+                        <div class="skill-badge" data-aos="zoom-in" data-aos-delay="100">
+                            <i class="fab fa-html5 html-icon"></i>
+                            <span>HTML5 / CSS3</span>
+                        </div>
+                        <div class="skill-badge" data-aos="zoom-in" data-aos-delay="200">
+                            <i class="fab fa-js js-icon"></i>
+                            <span>JavaScript</span>
+                        </div>
+                        <div class="skill-badge" data-aos="zoom-in" data-aos-delay="300">
+                            <i class="fas fa-database sql-icon"></i>
+                            <span>MySQL</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tools-grid mt-5" data-aos="fade-up">
+                <h3>Tools & Environments</h3>
+                <div class="tool-badges">
+                    <span class="tool-badge"><i class="fas fa-code"></i> VS Code</span>
+                    <span class="tool-badge"><i class="fas fa-book-open"></i> Jupyter</span>
+                    <span class="tool-badge"><i class="fas fa-moon"></i> Eclipse</span>
+                    <span class="tool-badge"><i class="fas fa-server"></i> Apache Tomcat</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Timeline / Experience & Certifications -->
+    <section id="experience" class="section">
+        <div class="container">
+            <div class="timeline-row">
+                <!-- Experience -->
+                <div class="timeline-col" data-aos="fade-right">
+                    <h2 class="section-title"><span>Experience</span></h2>
+                    <div class="timeline-box">
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <h4>Software Development Intern</h4>
+                            <p class="timeline-subtitle">Telegram Bot using Python</p>
+                            <p>Developed interactive Telegram bots harnessing Python, implementing data parsing and
+                                seamless API integrations.</p>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <h4>Event Head</h4>
+                            <p class="timeline-subtitle">ACM Students Chapter</p>
+                            <p>Orchestrated technical events, workshops, and coding challenges, fostering a vibrant tech
+                                community.</p>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <h4>Treasurer</h4>
+                            <p class="timeline-subtitle">ITYUKTA 2K25</p>
+                            <p>Managed financial budgets and resource allocation for the flagship IT symposium.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Certifications -->
+                <div id="certifications" class="timeline-col" data-aos="fade-left">
+                    <h2 class="section-title"><span>Certifications</span></h2>
+                    <div class="timeline-box">
+                        <div class="timeline-item cert-item">
+                            <div class="timeline-dot"></div>
+                            <i class="fas fa-certificate cert-icon"></i>
+                            <div>
+                                <h4>Machine Learning</h4>
+                                <p class="timeline-subtitle">SkillDzire</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item cert-item">
+                            <div class="timeline-dot"></div>
+                            <i class="fas fa-certificate cert-icon"></i>
+                            <div>
+                                <h4>Web Development</h4>
+                                <p class="timeline-subtitle">Coursera</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item cert-item">
+                            <div class="timeline-dot"></div>
+                            <i class="fas fa-certificate cert-icon"></i>
+                            <div>
+                                <h4>Oracle Cloud Infrastructure</h4>
+                                <p class="timeline-subtitle">Oracle</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Get In <span>Touch</span></h2>
+            <div class="contact-card glass-card default-tilt" data-aos="zoom-in">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="icon-box"><i class="fas fa-envelope"></i></div>
+                        <div class="detail">
+                            <p>Email</p>
+                            <a href="mailto:masoodvv38@gmail.com">masoodvv38@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="icon-box"><i class="fas fa-phone-alt"></i></div>
+                        <div class="detail">
+                            <p>Phone</p>
+                            <a href="tel:+91 7386666368">+91 7386666368</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="icon-box"><i class="fas fa-map-marker-alt"></i></div>
+                        <div class="detail">
+                            <p>Location</p>
+                            <span>Andhra Pradesh, India</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="social-links-footer">
+                    <a href="https://www.linkedin.com/in/mohammed-masood-6a79a42a5?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+                        class="social-icon" data-tooltip="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://github.com/Masood-Mohammed" class="social-icon" data-tooltip="GitHub"><i
+                            class="fab fa-github"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Mohammed Masoodulla Shariff. Designed for the Future.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Scripts -->
+    <!-- AOS Animation -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <!-- Vanilla Tilt -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.0/vanilla-tilt.min.js"></script>
+    <!-- Custom Scripts -->
+    <script src="script.js"></script>
+</body>
+
+</html>
